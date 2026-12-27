@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page not found — Rikash Design</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#11100E" />
+  <link rel="icon" href="assets/favicon-64.jpeg" type="image/jpeg" sizes="64x64" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <style>
+    :root { --bg:#11100e; --ink:#f3eee8; --muted:#b8b2a9; --line:rgba(243,238,232,0.14); --accent:#d9a46d; }
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{margin:0;min-height:100%}
+    body{
+      font-family:'Vastago Grotesk','Helvetica Neue',Arial,sans-serif;
+      background:var(--bg); color:var(--ink);
+      display:flex; align-items:center; justify-content:center;
+      padding:32px; -webkit-font-smoothing:antialiased;
+    }
+    .wrap{width:min(100%, 860px); padding:clamp(24px,4vw,56px) 0;}
+    .eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:24px}
+    .eyebrow::before{content:'';width:32px;height:1px;background:var(--accent)}
+    .code{font-size:clamp(4rem,14vw,10rem);line-height:.85;font-weight:800;letter-spacing:-.05em;color:#1f1d1a;margin:0 0 10px}
+    h1{font-size:clamp(2rem,5vw,3.8rem);line-height:1;letter-spacing:-.04em;margin:0 0 18px;font-weight:700}
+    h1 span{font-family:'DM Serif Display',Georgia,serif;font-style:italic;font-weight:400;color:var(--accent)}
+    p{font-size:17px;line-height:1.8;color:var(--muted);max-width:520px;margin:0 0 30px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;transition:transform .25s ease,background-color .25s ease,border-color .25s ease}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:var(--accent);color:#141210;border-color:var(--accent)}
+    .btn-outline{color:var(--ink);border-color:rgba(243,238,232,.28)}
+    .brand{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+    .brand strong{color:var(--ink)}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="eyebrow">404 Error</p>
+    <p class="code">404</p>
+    <h1>This page went <span>off-canvas.</span></h1>
+    <p>The page you’re looking for doesn’t exist or has been moved. Let’s get you back to the work.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="index.html">Back to Home</a>
+      <a class="btn btn-outline" href="https://wa.me/2348083017121" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+    </div>
+    <p class="brand"><strong>Rikash Design</strong> — Designs that make brands impossible to ignore.</p>
+  </main>
+</body>
+</html>
